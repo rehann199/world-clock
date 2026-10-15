@@ -14,6 +14,7 @@ Flutter · Dart · Kotlin · SQLite · IANA time zone data · Riverpod · D-pad 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
+![For sale](https://img.shields.io/badge/Product-For%20sale-7C4DFF)
 
 <img src="assets/artwork/world-clock-tv-banner-artwork.webp" width="760" alt="World Clock TV banner artwork"/>
 
@@ -23,13 +24,17 @@ Flutter · Dart · Kotlin · SQLite · IANA time zone data · Riverpod · D-pad 
 
 ---
 
-## Get the App
+## Availability
 
-<p>
-  <a href="https://play.google.com/store/apps/details?id=com.futurewatch.world_clock_tv&hl=en"><img alt="Get it on Google Play" src="https://img.shields.io/badge/Google%20Play-Get%20the%20app-414141?style=for-the-badge&logo=googleplay&logoColor=white" /></a>
-</p>
+**World Clock TV is not publicly released yet.** An Apple TV listing is coming soon; no store link is published at the time of this write-up.
 
-The Play listing is titled "World Clock TV" and describes a world clock for Android TV that shows global time zones. The app declares the Leanback launcher category and does not require a touchscreen.
+<!-- fw-sale:start -->
+## Reach & Availability
+
+| | |
+|---|---|
+| **Product sale** | This is a Future Watch product and it is **available to buy or license** for your own business. [Ask about buying World Clock TV](https://futurewatch.co/contact?type=product&ref=world-clock-tv) or email [rehan@futurewatch.co](mailto:rehan@futurewatch.co). |
+<!-- fw-sale:end -->
 
 ## Product at a Glance
 
